@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@700&family=Inter:wght@400;700&display=swap"rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+    <title>Jogo do amigo secreto</title>
+</head>
+<body>
+    <div class="apresentation">
+        <img src="img/logo.png" alt="logo amigo secreto" class="container-logo">
+    </div>
+
+    <p class="description">Digite o nome dos seus amigos</p>
+    <div class="search">
+        <input class="name" type="text" placeholder="Digite o nome do seu amigo">
+        <button class="button-search" onclick="adicionarAmigo()">Adicionar</button>
+    </div>
+    
+    <div id="list-friends"></div>
+    <div id="resultado-sorteio" style="display: none; font-size: 20px;"></div>
+    <button class="button-random" onclick="sortearAmigo()">Sortear amigo</button>
+
+    <footer>
+        <p> Jogo criado apenas para estudos!</p>
+        <a href="https://github.com/plucasm">
+            <img src="img/github.png" alt="imagem github" class="github-image">
+        </a>
+    </footer>
+    <script src="js/script.js"></script>    
+</body>
+</html>

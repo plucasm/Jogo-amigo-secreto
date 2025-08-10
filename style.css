@@ -1,0 +1,148 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    background-color:#008080;
+}
+
+.description {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 0.5rem;
+    margin: 10px;
+    font-size: 25px;
+    font-family: 'Chakra Petch', sans-serif;
+}
+.apresentation {
+    font-family: 'Chakra Petch', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 50%;
+    background-color: #008B8B;
+}
+
+.container-logo {
+    width: 600px;
+    padding: 2rem;
+}
+
+.container-logo:hover {
+    transform: scale(1.1);
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    width: 100%;
+    border-radius: 15px;
+    height: 72px;
+    border: none;
+    padding: 2rem;
+}
+
+.name {
+    width: 20vh;
+    height: 3vh;
+    border-radius: 15px;
+    color: black;
+}
+
+.button-search {
+    border-radius: 15px;
+    height: 3vh;
+    width: 8vh;
+    background-color: rgb(163, 163, 240);
+    color: rgb(0, 0, 0);
+    cursor: pointer;
+    font-family: 'Chakra Petch', sans-serif;
+    border: none;
+}
+
+.button-random {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    height: 30px;
+    width: 120px; 
+    background-color: rgb(163, 163, 240);
+    color: rgb(0, 0, 0);
+    cursor: pointer;
+    font-family: 'Chakra Petch', sans-serif;
+    margin: 20px auto; /* Centraliza horizontalmente e adiciona espaço */
+    border: none;
+}
+
+.button-random:hover {
+    background-color: rgb(38, 38, 82);
+    color: aliceblue;
+}
+
+.button-search:hover {
+    background-color: rgb(38, 38, 82);
+    color: aliceblue;
+}
+
+#list-friends {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 5px;
+    font-family: 'Chakra Petch', sans-serif;
+}
+
+#resultado-sorteio {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 20px;
+    margin: 20px;
+    text-align: center; 
+    box-sizing: border-box;
+    font-family: 'Chakra Petch', sans-serif;
+}
+
+.btn-remover {
+    cursor: pointer;
+    background-color: rgb(18, 18, 58);
+    color: aliceblue;
+    margin: 2px;
+    width: 20px;
+    height: 20px;
+    border-radius: 5px; 
+}
+
+.btn-remover:hover {
+    background-color: rgb(54, 54, 179);
+}
+
+footer {
+    position: fixed;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 10vh; /* Altura relativa à tela */
+    font-family: 'Chakra Petch', sans-serif;
+}
+
+.github-image {
+    width: 100px;
+}
+
+.github-image:hover {
+  transform: scale(1.1); /* Aumenta ligeiramente ao passar o mouse */
+}
